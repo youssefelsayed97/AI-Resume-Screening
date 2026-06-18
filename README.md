@@ -46,7 +46,7 @@ Gemini LLM Decision
 Clone the repository
 
 ```bash
-git clone https://github.com/youssefelsayed97/AI-Resume-Screener.git
+git clone https://github.com/youssefelsayed97/AI-Resume-Screening.git
 ```
 
 Install dependencies
